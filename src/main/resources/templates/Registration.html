@@ -1,0 +1,86 @@
+<html>
+    <head>
+        <title>
+            Registration Form
+        </title>
+        <link rel="stylesheet" th:href="@{/css/Registration.css}">
+    </head>
+    <center>
+   <header>
+       <h1> Registration Form</h1>
+   </header>
+    </center>
+    
+    <body>
+        <center>
+        <form th:action="@{/save}" method="post">
+            <br>
+            <div class="form-row">
+            <label for="first"> First Name </label>
+            <input type="text" placeholder="First Name" name="first_name" required> 
+            </div>
+            <br>
+
+            <div class="form-row">
+            <label for="last">Last Name </label>
+            <input type="text" placeholder="Last Name" name="last_name" required>
+            </div>
+             <br>
+
+            <div class="form-row">
+            <label for="gen">Gender </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <label for="m">Male</label>
+            <input type="radio" name="Gender" value="male" id="m" required>
+            <label for="f">Female</label>
+            <input type="radio" name="Gender" value="female" id="f" required>
+            </div>
+            <br>
+
+            <div class="form-row">
+            <label for="state">State </label>
+            <select name="state" id="state" required >
+                <option value="">Select State</option>
+                <option value="Kerala" name="Kerala">Kerala </option>
+                <option value="Tamilnadu" name="Tamilnadu">Tamilnadu</option>
+                <option value="Karnataka" name="Karnataka">Karnataka</option>
+            </select> 
+            </div>
+            <br>
+            <div class="form-row">
+            <label for="mob">Mobile</label> 
+            <input type="text" placeholder="Mobile" name="mobile" required> 
+            </div>
+            <br>
+
+            <div class="form-row">
+            <label for="email">Email ID  </label>
+            <input type="email" placeholder="Email ID" name="email_id" required>
+            </div>
+            <br>
+
+            <div class="form-check">
+            <input type="checkbox" id="cons"  > <label for="cons" class="consent"> i consent here by clicking this</label>
+            </div>
+            <br>
+            <br>
+
+            <div class="form-button">
+            <input type="submit" class="btn-submit" id="sbmtbtn" disabled>
+            </div>
+            
+
+        </form>
+   
+        </center>
+        <script>
+       document.addEventListener("DOMContentLoaded", function () {
+    const checkbox = document.getElementById("cons");
+    const button = document.getElementById("sbmtbtn");
+
+    checkbox.addEventListener("change", function () {
+        button.disabled = !this.checked;
+    });
+});
+        </script>
+    </body>
+</html>

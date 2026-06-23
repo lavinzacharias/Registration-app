@@ -1,0 +1,96 @@
+body{
+    background-color: aquamarine;
+}
+
+header{
+    height: 120px;
+    width: 550;
+    text-align: center;
+    background-color: lightgoldenrodyellow;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    border: 1px solid;
+}
+form{
+    height: 750px;
+    width:550px;
+    text-align: left;
+    background-color: lightgoldenrodyellow;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+      justify-items: start;
+    
+}
+input {
+  width: 100%;
+  margin-left: 15px;
+  padding: 5px;
+}
+.form-row{
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;      
+  width: 100%;
+  max-width: 400px;           
+  margin-bottom: 15px;
+  padding-left: 50px;
+}
+label {
+  width: 120px;            
+  text-align: left;          
+}
+select{
+  width: 100%;
+  margin-left: 15px;
+  padding: 5px;
+}
+
+.form-button{
+     align-items: center;  
+     padding-left: 40%;
+}
+.form-check{
+     align-items: center;  
+     padding-left: 25%;
+     display: block;
+     width: 100%;
+}
+input[type="checkbox"]{
+    cursor: pointer;     /* Makes it feel clickable */
+  width: 18px;         /* Optional: makes the checkbox a bit larger */
+  height: 18px;
+   padding: 10px 20px;    
+}
+.consent{
+    padding-left: 5%;     
+     text-align: right;    
+}
+.btn-submit {
+  background-color: #004a99; /* Professional Banking Blue */
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Smooth transition for color and scaling */
+}
+
+/* Hover State (Only when enabled) */
+.btn-submit:not(:disabled):hover {
+  background-color: #003366;
+  transform: translateY(-1px); /* Slight lift effect */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Disabled State */
+.btn-submit:disabled {
+  background-color: #d1d1d1; /* Light grey */
+  color: #888888;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
